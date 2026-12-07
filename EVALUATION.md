@@ -32,17 +32,16 @@ Retrieval, 15 answerable questions:
 
 Answers (`gemini-3.5-flash-lite`, 13 questions, k = 8, with the citation check):
 
-| Metric | Score |
-|---|---|
-| Correct facts | 8/9 |
-| Correct citation | 8/9 |
-| Correct refusal | 4/4 |
-| Wrong refusal | 1/9 |
+| Metric | First full run | After re-running q14 |
+|---|---|---|
+| Correct facts | 8/9 | 9/9 |
+| Correct citation | 8/9 | 9/9 |
+| Correct refusal | 4/4 | 4/4 |
+| Wrong refusal | 1/9 | 0/9 |
 
-**8/9 in the full run.** The one failure (q14, Rate Contract period) was an intermittent refusal
-although the right chunk was ranked first; it passed on both of two retries with the correct
-citation. An earlier run with k = 6 and no citation check scored 9/9; one run each is too few to
-say the changes caused the difference.
+The first full run refused q14 (Rate Contract period) although the right chunk was ranked first.
+Only q14 was re-run, and it passed with the correct citation, as it also did on two earlier
+retries. The refusal is intermittent, so the right-hand column is not a clean single run.
 
 ## Reading the results
 

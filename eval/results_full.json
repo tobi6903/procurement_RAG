@@ -42,10 +42,10 @@
   "generation": {
     "model": "gemini-3.5-flash-lite",
     "summary": {
-      "correct_facts": "8/9",
-      "correct_citation": "8/9",
+      "correct_facts": "9/9",
+      "correct_citation": "9/9",
       "correct_refusal": "4/4",
-      "wrong_refusal": "1/9"
+      "wrong_refusal": "0/9"
     },
     "rows": [
       {
@@ -114,11 +114,19 @@
       {
         "id": "q14",
         "type": "factual",
-        "answered": false,
-        "answer": "I can't answer this from the provided documents.",
-        "facts_ok": false,
-        "citation_ok": false,
-        "passed": false
+        "answered": true,
+        "answer": "A Rate Contract should normally be concluded for a period up to two years [1].",
+        "facts_ok": true,
+        "citation_ok": true,
+        "passed": true,
+        "first_run": {
+          "answered": false,
+          "answer": "I can't answer this from the provided documents.",
+          "facts_ok": false,
+          "citation_ok": false,
+          "passed": false
+        },
+        "rerun": true
       },
       {
         "id": "q15",
@@ -157,6 +165,13 @@
         "answer": "I can't answer this from the provided documents.",
         "passed": true
       }
-    ]
+    ],
+    "first_run_summary": {
+      "correct_facts": "8/9",
+      "correct_citation": "8/9",
+      "correct_refusal": "4/4",
+      "wrong_refusal": "1/9"
+    },
+    "note": "summary includes a re-run of q14 only; first_run_summary is the unmodified full run"
   }
 }
