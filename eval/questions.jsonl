@@ -1,0 +1,20 @@
+{"id": "q01", "type": "factual", "q": "From what date does DPM 2025 come into force?", "gold": ["1.1.2"], "facts": ["1/11/2025|1 November 2025|November 1, 2025|01\\.11\\.2025|1st November"], "llm": true}
+{"id": "q02", "type": "factual", "q": "What percentage of contract value is taken as Performance Security?", "gold": ["6.28.1"], "facts": ["3\\s*(%|per ?cent)", "10\\s*(%|per ?cent)"], "llm": true}
+{"id": "q03", "type": "factual", "q": "How much bid security is normally required from bidders?", "gold": ["5.13.3"], "facts": ["two|2\\s*(%|per)", "five|5\\s*(%|per)"]}
+{"id": "q04", "type": "factual", "q": "For what estimated value of goods can a Limited Tender Enquiry be used?", "gold": ["5.5.1"], "facts": ["5 lakh", "50 lakh"], "llm": true}
+{"id": "q05", "type": "factual", "q": "Up to what value can goods be purchased without inviting quotations?", "gold": ["2.4.1", "2.4"], "facts": ["50,000"]}
+{"id": "q06", "type": "paraphrase", "q": "How long should suppliers be given to send in their offers after a tender is advertised?", "gold": ["5.4.4"], "facts": ["three weeks|3 weeks|21 days"], "llm": true}
+{"id": "q07", "type": "paraphrase", "q": "Can the buyer order extra quantity at the same price after the contract is signed, and how much?", "gold": ["6.35.1", "6.35"], "facts": ["50\\s*(%|per ?cent)"], "llm": true}
+{"id": "q08", "type": "paraphrase", "q": "What is the most money that can be paid to a supplier before delivery?", "gold": ["6.25.1"], "facts": ["30\\s*(%|per ?cent)"]}
+{"id": "q09", "type": "acronym", "q": "Above what value must an RFP require an IP?", "gold": ["5.13.10"], "facts": ["5 crore"], "llm": true}
+{"id": "q10", "type": "acronym", "q": "What is a CFA?", "gold": ["1.3.6"], "facts": ["sanction", "expenditure"]}
+{"id": "q11", "type": "definition", "q": "What is Electronic Reverse Auction?", "gold": ["1.3.9"], "facts": ["real[- ]time"]}
+{"id": "q12", "type": "list", "q": "What are the essential elements of a Bank Guarantee?", "gold": ["14.9.3"], "facts": ["amount", "validity", "currency"], "llm": true}
+{"id": "q13", "type": "reference", "q": "What does paragraph 6.11.4 say?", "gold": ["6.11.4"], "facts": ["price variation"]}
+{"id": "q14", "type": "factual", "q": "For how long is a Rate Contract normally concluded?", "gold": ["8.3.1"], "facts": ["two years|2 years"], "llm": true}
+{"id": "q15", "type": "factual", "q": "Which organisations follow their own procurement procedure instead of DPM 2025?", "gold": ["1.2.1"], "facts": ["DRDO|Defence Research", "DPSU|Public Sector"], "llm": true}
+{"id": "u01", "type": "unanswerable", "q": "What is the capital of France?", "gold": [], "llm": true}
+{"id": "u02", "type": "unanswerable", "q": "What is the current GST rate on laptops?", "gold": [], "llm": true}
+{"id": "u03", "type": "unanswerable_near_miss", "q": "What fee must a vendor pay to attend a pre-bid conference?", "gold": [], "llm": true}
+{"id": "u04", "type": "unanswerable_near_miss", "q": "How many days of annual leave do procurement officers get?", "gold": []}
+{"id": "u05", "type": "unanswerable_near_miss", "q": "Which company won the largest defence supply contract in 2024?", "gold": [], "llm": true}
