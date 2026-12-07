@@ -42,10 +42,10 @@
   "generation": {
     "model": "gemini-3.5-flash-lite",
     "summary": {
-      "correct_facts": "9/9",
-      "correct_citation": "9/9",
+      "correct_facts": "8/9",
+      "correct_citation": "8/9",
       "correct_refusal": "4/4",
-      "wrong_refusal": "0/9"
+      "wrong_refusal": "1/9"
     },
     "rows": [
       {
@@ -61,7 +61,7 @@
         "id": "q02",
         "type": "factual",
         "answered": true,
-        "answer": "Performance Security is payable by the supplier at the rate of 3% to 10% of the contract value (including taxes and duties) [1]. For Rate Contracts, the authority concluding the Rate Contract(s) shall obtain performance security at 3% to 10% of the estimated value of overall drawl against the RC [2].",
+        "answer": "Performance Security is payable by the supplier at the rate of 3% to 10% of the contract value (including taxes and duties) [1].",
         "facts_ok": true,
         "citation_ok": true,
         "passed": true
@@ -70,7 +70,7 @@
         "id": "q04",
         "type": "factual",
         "answered": true,
-        "answer": "A Limited Tender Enquiry can be adopted when the estimated value of the goods to be procured is above ₹ 5 lakh up to ₹ 50 lakh [1]. Under special circumstances, it may also be adopted for procurements with an estimated value of more than ₹ 50 lakh, subject to approval by the CFA and in consultation with the IFA where required [1].",
+        "answer": "A Limited Tender Enquiry (LTE) may be adopted when the estimated value of the goods to be procured is above ₹ 5 lakh up to ₹ 50 lakh [1]. Additionally, under special circumstances and subject to approval by the CFA and in consultation with the IFA, the LTE method may also be adopted where the estimated value of the procurement is more than ₹ 50 lakh [1].",
         "facts_ok": true,
         "citation_ok": true,
         "passed": true
@@ -79,7 +79,7 @@
         "id": "q06",
         "type": "paraphrase",
         "answered": true,
-        "answer": "Ordinarily, the minimum time to be allowed for submission of bids is three weeks from the date of publication of the tender notice [3]. A reduced, but reasonable time frame for submission of bids may be given, as deemed appropriate by the CFA or PC, in cases of retendering, operational requirements, and emergent procurement [3]. Where the Department also contemplates obtaining bids from abroad, the minimum period shall be kept as four weeks for both domestic and foreign bidders, and in case of any urgent requirement, this period may be reduced by the CFA or PC, if constituted [3].",
+        "answer": "Ordinarily, the minimum time to be allowed for submission of bids is three weeks from the date of publication of the tender notice [3]. A reduced, but reasonable time frame for submission of bids may be given, as deemed appropriate by the CFA or PC, in cases of retendering, operational requirements and emergent procurement [3]. Where the Department also contemplates obtaining bids from abroad, the minimum period shall be kept as four weeks for both domestic and foreign bidders [3]. In case of any urgent requirement, the period may be reduced by the CFA or PC, if constituted [3].",
         "facts_ok": true,
         "citation_ok": true,
         "passed": true
@@ -88,7 +88,7 @@
         "id": "q07",
         "type": "paraphrase",
         "answered": true,
-        "answer": "Yes, the purchaser retains the right to place orders for additional quantity up to a maximum of 50% of the originally contracted quantity at the same rate and terms of the contract under the Option Clause, provided the clause has been incorporated in the original contract [1]. Alternatively, a Repeat Order of up to a maximum of 50% of the original ordered quantity against a previous order may be placed at the same cost and terms and conditions if provision is made in the RFP and the Contract [3]. When both Option and Repeat Order clauses are utilized in tandem, the maximum quantity of procurement under these two clauses together cannot exceed 50% of the original ordered quantity [4]. Additionally, a plus/minus tolerance clause of up to 25 percent may be incorporated in the RFP to increase or decrease the quantity from the issue of RFP till the placement of the contract in exceptional circumstances [2].",
+        "answer": "Yes, under the Option Clause, the purchaser retains the right to place orders for additional quantities up to a maximum of 50% of the originally contracted quantity at the same rate and terms of the contract, provided this clause was incorporated in the original contract [1]. Alternatively, a plus/minus tolerance clause of up to 25 percent may be incorporated in the RFP, reserving the buyer's right to increase or decrease the quantity of the required goods/services up to that limit without any change in terms, conditions, and per-unit prices [2]. Furthermore, a Repeat Order of up to a maximum of 50% of the original ordered quantity against a previous order may be placed at the same cost and terms and conditions if provided for in the RFP and Contract [3]. When Option and Repeat Order clauses are used in tandem, the maximum quantity of procurement under these two clauses together cannot exceed 50% of the original ordered quantity [4].",
         "facts_ok": true,
         "citation_ok": true,
         "passed": true
@@ -97,7 +97,7 @@
         "id": "q09",
         "type": "acronym",
         "answered": true,
-        "answer": "RFPs for all procurements exceeding ₹ 5 crore are required to include the requirement for vendors to submit a pre-contract Integrity Pact [1].",
+        "answer": "RFPs for all procurements exceeding ₹ 5 crore are to include the requirement for vendors to submit a pre-contract Integrity Pact (IP) [1].",
         "facts_ok": true,
         "citation_ok": true,
         "passed": true
@@ -114,17 +114,17 @@
       {
         "id": "q14",
         "type": "factual",
-        "answered": true,
-        "answer": "A Rate Contract should normally be concluded for a period up to two years [1].",
-        "facts_ok": true,
-        "citation_ok": true,
-        "passed": true
+        "answered": false,
+        "answer": "I can't answer this from the provided documents.",
+        "facts_ok": false,
+        "citation_ok": false,
+        "passed": false
       },
       {
         "id": "q15",
         "type": "factual",
         "answered": true,
-        "answer": "The Defence Research and Development Organisation (DRDO) and the Defence Public Sector Undertakings (DPSUs) will continue to follow their own procurement procedure [3].",
+        "answer": "The Defence Research and Development Organisation (DRDO) and the Defence Public Sector Undertakings (DPSUs) continue to follow their own procurement procedure [3].",
         "facts_ok": true,
         "citation_ok": true,
         "passed": true

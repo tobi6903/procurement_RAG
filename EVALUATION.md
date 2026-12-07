@@ -30,14 +30,19 @@ Retrieval, 15 answerable questions:
 | hybrid (RRF) | 0.47 | 0.80 | **1.00** | 0.65 |
 | hybrid + rerank (used) | **0.67** | **0.93** | 0.93 | **0.77** |
 
-Answers (`gemini-3.5-flash-lite`, 13 questions, run with k = 6 and not re-run since k became 8):
+Answers (`gemini-3.5-flash-lite`, 13 questions, k = 8, with the citation check):
 
 | Metric | Score |
 |---|---|
-| Correct facts | 9/9 |
-| Correct citation | 9/9 |
+| Correct facts | 8/9 |
+| Correct citation | 8/9 |
 | Correct refusal | 4/4 |
-| Wrong refusal | 0/9 |
+| Wrong refusal | 1/9 |
+
+**8/9 in the full run.** The one failure (q14, Rate Contract period) was an intermittent refusal
+although the right chunk was ranked first; it passed on both of two retries with the correct
+citation. An earlier run with k = 6 and no citation check scored 9/9; one run each is too few to
+say the changes caused the difference.
 
 ## Reading the results
 
@@ -54,13 +59,13 @@ correct, but **the citation was wrong**: it cited paragraph 12.5.5 for text foun
 paragraph 5.4.4.
 
 Fixed with `rag/citations.py` (word-overlap check). Verified on that question, where all four
-citations moved to the right source, and by replaying the 9 saved answers, where none moved.
+citations moved to the right source, and by replaying the 9 answers saved from the k = 6 run, where none moved.
 The check has only been seen correcting this one real error.
 
 ## How far to trust this
 
 - The set is small and was written by the system's builder with the text in view, so it is
-  likely easier than real user questions. Perfect answer scores do not mean the system is
+  likely easier than real user questions. High answer scores do not mean the system is
   always right.
 - Fact match checks that expected strings are present, not that everything else is correct.
-- Answers were scored in one run.
+- Each reported score comes from one run, and answers can differ between runs.
